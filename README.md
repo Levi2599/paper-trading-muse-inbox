@@ -1,1 +1,1 @@
-# -paper-trading-muse-inbox
+# paper-trading-muse-inbox
