@@ -1,0 +1,204 @@
+# FROZEN universe for ai-manager-pilot-2 forward phase. Frozen 2026-11-14 on Amit's explicit approval; do NOT edit (its digest is part of the ledger identity).
+# Copied unchanged from config/candidates-draft.txt; per-day eligibility filters still apply and drops are reported.
+# DRAFT candidate pool for the frozen-universe generator. NOT approved.
+# Chosen from the assistant's own general knowledge on 2026-11-13. NOT verified against Alpaca or any
+# data source: not checked for listing status, mergers, delistings, symbol changes, liquidity or share class.
+# Amit must read and approve (or edit) this list before it is used. The downloader only checks that each
+# symbol exists, is active and tradable at Alpaca; it cannot tell a common stock from an ETF, so every
+# symbol below is declared a US-domiciled common stock by whoever approves this file.
+# Intended: large, liquid US common stocks across sectors so the "top 50 by 20-day median dollar volume"
+# rule has real choice. No ETFs, ADRs, preferreds, units or SPACs on purpose.
+# MUST CHECK before use: foreign-domiciled companies that trade as ordinary shares were left out on purpose
+# (for example ACN, LIN, CB, MDT, ETN, TT, JCI, APTV, AON). The old 50-name draft in config/experiment.json
+# contains ACN and LIN; they are not in this file. Rename/merger risk: any symbol the downloader reports as
+# unknown or inactive is skipped and listed in its summary.
+#
+# Technology and communication
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+AVGO
+TSLA
+ORCL
+ADBE
+CRM
+AMD
+INTC
+QCOM
+TXN
+CSCO
+IBM
+INTU
+NOW
+AMAT
+MU
+LRCX
+KLAC
+ADI
+PANW
+SNPS
+CDNS
+NFLX
+UBER
+PYPL
+ADP
+ANET
+PLTR
+CRWD
+MSI
+ROP
+FTNT
+WDAY
+DELL
+HPQ
+EBAY
+BKNG
+ADSK
+DIS
+CMCSA
+VZ
+T
+TMUS
+CHTR
+# Financials
+JPM
+BAC
+WFC
+C
+GS
+MS
+SCHW
+BLK
+AXP
+V
+MA
+USB
+PNC
+TFC
+COF
+MET
+PRU
+AIG
+SPGI
+MCO
+ICE
+CME
+BRK.B
+PGR
+TRV
+ALL
+# Health care
+UNH
+LLY
+JNJ
+MRK
+ABBV
+PFE
+TMO
+ABT
+DHR
+AMGN
+GILD
+BMY
+CVS
+CI
+ELV
+ISRG
+SYK
+BSX
+VRTX
+REGN
+ZTS
+HCA
+MCK
+BDX
+EW
+# Consumer
+HD
+LOW
+MCD
+SBUX
+NKE
+TJX
+ROST
+TGT
+GM
+F
+MAR
+HLT
+CMG
+ORLY
+AZO
+DHI
+LEN
+WMT
+COST
+PG
+KO
+PEP
+PM
+MO
+MDLZ
+CL
+KMB
+GIS
+KHC
+STZ
+KR
+SYY
+# Energy
+XOM
+CVX
+COP
+EOG
+SLB
+OXY
+PSX
+MPC
+VLO
+WMB
+KMI
+OKE
+# Industrials
+GE
+CAT
+DE
+HON
+UNP
+UPS
+RTX
+LMT
+NOC
+GD
+BA
+FDX
+CSX
+NSC
+WM
+EMR
+ITW
+MMM
+LHX
+# Utilities, materials, real estate
+NEE
+DUK
+SO
+D
+AEP
+EXC
+APD
+SHW
+ECL
+NEM
+FCX
+DOW
+AMT
+PLD
+EQIX
+SPG
+O
+CCI
+PSA
