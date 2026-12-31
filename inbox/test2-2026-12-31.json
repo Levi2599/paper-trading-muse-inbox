@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "test": true,
+  "collector": "Muse",
+  "items": [
+    {
+      "symbol": "MACRO",
+      "type": "macro",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/metro.htm",
+      "published_at": "2026-12-30T15:00:00Z",
+      "retrieved_at": "2026-12-31T11:34:30Z",
+      "headline_or_quote": "METROPOLITAN AREA EMPLOYMENT AND UNEMPLOYMENT - NOVEMBER 2026"
+    },
+    {
+      "symbol": "GOOGL",
+      "type": "filing",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "published_at": "2026-12-29T14:24:27Z",
+      "retrieved_at": "2026-12-31T11:34:30Z",
+      "headline_or_quote": "Item 1.05. Material Cybersecurity Incidents."
+    },
+    {
+      "symbol": "MACRO",
+      "type": "macro",
+      "publisher": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/releases/h8/current/h8.pdf",
+      "published_at": "2026-12-28T21:15:00Z",
+      "retrieved_at": "2026-12-31T11:34:30Z",
+      "headline_or_quote": "H.8 ASSETS AND LIABILITIES OF COMMERCIAL BANKS IN THE UNITED STATES"
+    }
+  ],
+  "suspicious": []
+}
