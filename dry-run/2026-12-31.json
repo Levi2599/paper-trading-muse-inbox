@@ -1,0 +1,62 @@
+{
+  "collector": "Muse",
+  "date": "2026-12-31",
+  "dry_run": true,
+  "items": [
+    {
+      "headline_or_quote": "Form 4: Javier Olivan, Chief Operating Officer sold 1,466 shares at $725.77 (about $1,064,019) on 2026-12-28",
+      "published_at": "2026-12-30T23:46:43Z",
+      "publisher": "SEC EDGAR",
+      "retrieved_at": "2026-12-31T21:06:00Z",
+      "symbol": "META",
+      "type": "filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326020033/0000950103-26-020033-index.htm"
+    },
+    {
+      "headline_or_quote": "Form 4: Timothy A. Leach, Director sold 23,132 shares at $139.31 (about $3,222,519) on 2026-12-30",
+      "published_at": "2026-12-31T02:30:04Z",
+      "publisher": "SEC EDGAR",
+      "retrieved_at": "2026-12-31T21:07:00Z",
+      "symbol": "COP",
+      "type": "filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526515675/0001193125-26-515675-index.htm"
+    },
+    {
+      "headline_or_quote": "The Job Openings and Labor Turnover news release for November 2026 is scheduled to be published on Tuesday, January 5, 2027, at 10:00 a.m. (ET).",
+      "published_at": "2026-12-01T15:00:00Z",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "retrieved_at": "2026-12-31T21:14:00Z",
+      "symbol": "MACRO",
+      "type": "calendar",
+      "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+    },
+    {
+      "headline_or_quote": "The Employment Situation for December 2026 is scheduled to be published on Friday, January 8, 2027, at 8:30 a.m. (ET).",
+      "published_at": "2026-12-04T13:30:00Z",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "retrieved_at": "2026-12-31T21:14:00Z",
+      "symbol": "MACRO",
+      "type": "calendar",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    },
+    {
+      "symbol": "INTC",
+      "type": "filing",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199-index.htm",
+      "published_at": "2026-12-31T21:07:53Z",
+      "retrieved_at": "2026-12-31T21:50:00Z",
+      "headline_or_quote": "Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers"
+    },
+    {
+      "symbol": "MU",
+      "type": "filing",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1354116/000135411626000007/0001354116-26-000007-index.htm",
+      "published_at": "2026-12-31T21:22:35Z",
+      "retrieved_at": "2026-12-31T21:53:00Z",
+      "headline_or_quote": "Form 4: MaryAnn Wright, Director sold 5,000 shares at $783.24 (about $3,916,185) on 2026-12-29"
+    }
+  ],
+  "suspicious": []
+}
